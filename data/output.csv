@@ -1,0 +1,4 @@
+id,city,sales,profit,category
+1,NY,100,20.0,Low
+2,SF,180,36.0,High
+3,LA,130,26.0,Low
